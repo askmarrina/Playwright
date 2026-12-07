@@ -47,16 +47,16 @@ public class FormularTest {
 
     @And("Uzivatel zaskrtne radiobutton female")
     public void uzivatelZaskrtneRadiobuttonFemale() {
-        stranka.locator("xpath=/html/body/main/div/div/div[2]/form/div[3]/div/div/div[2]/input").check();
+        formularPage.kliknutiNaFemaleRadiobutton();
     }
 
     @Then("Uzivatel vidi zaskrtnuto female")
     public void uzivatelVidiZaskrtnutoFemale() {
-        assertThat(stranka.locator("xpath=/html/body/main/div/div/div[2]/form/div[3]/div/div/div[2]/input")).isChecked();
+        formularPage.jeFemaleRadiobuttonZaskrtnut();
     }
 
     @And("Uzivatel vidi zaskrtnuto male")
     public void uzivatelVidiZaskrtnutoMale() {
-        assertThat(stranka.locator("#gender")).not().isChecked();
+        formularPage.jeMaleRadiobuttonZaskrtnuty();
     }
 }
