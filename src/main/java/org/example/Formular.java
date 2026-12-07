@@ -4,6 +4,7 @@ import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserType;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -20,6 +21,11 @@ public class Formular {
         playwright = Playwright.create();
         prohlizec = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
         stranka = prohlizec.newPage();
+    }
+
+    @AfterEach
+    public void uklid() {
+        playwright.close();
     }
 
     @Test
