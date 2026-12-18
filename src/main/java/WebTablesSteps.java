@@ -68,7 +68,7 @@ public class WebTablesSteps {
         webTablesPage.submitForm();
     }
 
-    // Overenie, či bol nový zamestnanec pridaný do tabuľky.
+    // Overenie, či bol nový zamestnanec pridaný do tabuľky
     @Then("Novy zamestnanec sa nachadza v tabulke")
     public void novyZamestnanecSaNachadzaVTabulke() {
         webTablesPage.verifyNewEmployeeAdded("Marina");
